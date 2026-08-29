@@ -1,170 +1,27 @@
-Hi, I'm Vijay Balas 👋
+# 💫 About Me:
+Hi, I'm Vijay Balas 👋<br><br>Aspiring Quantitative Researcher | Mathematics | Computational Finance | Machine Learning<br><br>I am an aspiring PhD researcher and quantitative researcher with an interdisciplinary background in Mathematics and Computer Applications. I work at the intersection of mathematical theory, statistical inference, optimisation, machine learning and computational research.<br><br>My long-term goal is to build a career in quantitative research, quantitative finance, systematic trading and high-frequency trading, while pursuing research that combines rigorous mathematics with efficient computational methods.<br><br>🔬 About Me<br><br>🎓 MSc Mathematics — Sathyabama Institute of Science and Technology<br><br>💻 MCA — GLA University<br><br>🧮 Strong foundation in probability, stochastic processes, statistical inference, optimisation, numerical methods and mathematical modelling<br><br>📊 Interested in quantitative finance, algorithmic trading, portfolio optimisation and alpha research<br><br>🤖 Researching machine learning, reinforcement learning, inverse reinforcement learning and Bayesian modelling<br><br>🧠 Interested in operations research and decision-making under uncertainty<br><br>🧪 Passionate about reproducible computational research, open-source projects and rigorous experimentation<br><br>🌏 Based in India<br><br>🎯 Career Goal<br><br>My goal is to become a quantitative researcher capable of moving between:<br><br>Mathematics → Statistical Modelling → Algorithms → C++/Python → Backtesting → Risk Management → Real-World Systems<br><br>I want to pursue doctoral-level research while developing the engineering and quantitative skills required for research-driven roles in quant trading, systematic investment, market microstructure, financial modelling and high-performance computing.<br><br>🧩 Research Interests<br><br>Quantitative Finance • Algorithmic & Systematic Trading • High-Frequency Trading • Alpha Research • Portfolio Optimisation • Stochastic Modelling • Financial Time Series • Risk Modelling • Operations Research • Mathematical Optimisation • Reinforcement Learning • Inverse Reinforcement Learning • Bayesian Inference • Machine Learning for Finance • Computational Modelling • Market & Mechanism Design<br><br>🛠️ Technical Skills<br><br>Programming: Python C++ R MATLAB SQL<br><br>Quantitative & Mathematical: Probability Statistics Stochastic Processes Optimisation Numerical Methods Statistical Inference Simulation Risk Modelling Linear Algebra<br><br>Machine Learning: Machine Learning Deep Learning Reinforcement Learning Inverse Reinforcement Learning Generative Modelling Classification Regression Feature Engineering<br><br>Scientific Computing: NumPy Pandas SciPy CVXPY PyTorch Scikit-learn Matplotlib Jupyter LaTeX<br><br>Engineering & Reproducibility: Git GitHub Linux Docker Pytest GitHub Actions CI/CD FastAPI React TypeScript<br><br>🚀 Featured Projects<br><br>1. A Two-Stage Local Flexibility Market<br><br>Operations Research • Energy Systems • Mathematical Optimisation<br><br>A computational research project studying sequential local flexibility-market clearing under network and economic constraints. Focus areas include flexibility procurement, distributed energy resources, network constraints, sequential decision-making, economic incentives and market design.<br><br>🔗 Repository<br><br>2. Advanced Portfolio Optimization<br><br>Shrinkage • CVaR • Black–Litterman • Hierarchical Risk Parity<br><br>Extended classical portfolio optimisation into a computational research pipeline using 87 stocks and 261 weekly observations.<br><br>Implemented Ledoit–Wolf covariance shrinkage, CVaR optimisation, Black–Litterman allocation, Hierarchical Risk Parity, walk-forward out-of-sample backtesting, transaction costs and risk/performance analysis.<br><br>Built using Python, NumPy, Pandas, SciPy and CVXPY.<br><br>🔗 Repository<br><br>3. Learning and Adaptation in Urban Route Choice<br><br>Maximum-Entropy IRL • Bayesian Updating • Computational Behavioural Modelling<br><br>A reproducible independent research project using a real OpenStreetMap street network of Ahmedabad.<br><br>Implemented a link-based Markov Decision Process, Maximum-Entropy Inverse Reinforcement Learning, soft value iteration, state-visitation recursion, analytical gradients, L-BFGS-B optimisation and Gaussian/Kalman-style Bayesian belief updating.<br><br>Achieved Pearson r = 0.973 for population-level reward recovery with approximately 4,000 lines of tested Python and 230 automated tests.<br><br>🔗 Repository<br><br>4. Synthetic Fraud Transaction Generation & Detection<br><br>CVAE • Differential Privacy • Financial Machine Learning<br><br>An MCA research project investigating the privacy–utility trade-off in synthetic financial data generation.<br><br>Implemented Conditional Variational Autoencoders, Differentially Private SGD, privacy accounting, synthetic data generation, fraud classification and privacy/fidelity evaluation using PyTorch, Opacus and Scikit-learn.<br><br>🔗 Repository<br><br>5. Wave Attractors in Rotating and Stratified Fluids<br><br>Mathematical Modelling • Differential Equations • Fluid Dynamics<br><br>MSc Mathematics research involving internal gravity and inertial waves, wave reflection, ray tracing, wave-attractor formation, viscous dissipation, shear-layer behaviour, nonlinear stratification and Triadic Resonant Instability.<br><br>🔗 GitHub Profile<br><br>📈 Quantitative Research<br><br>WorldQuant BRAIN — IQC 2026<br><br>I explore systematic equity-alpha research through value, momentum, reversal and quality hypotheses using time-series operators, cross-sectional ranking, neutralisation, decay and diversification.<br><br>Stage 1: Gold Level<br>Reported rank: 3,827 / 152,532 — Top 2.5%<br><br>🧪 How I Approach Research<br><br>A good quantitative project should go beyond producing a model that simply works on one dataset.<br><br>Research Question<br>        ↓<br>Mathematical Hypothesis<br>        ↓<br>Data & Feature Design<br>        ↓<br>Statistical Testing<br>        ↓<br>Model / Algorithm<br>        ↓<br>Backtesting / Simulation<br>        ↓<br>Out-of-Sample Validation<br>        ↓<br>Risk Analysis<br>        ↓<br>Reproducible Implementation<br><br>I care particularly about look-ahead bias, overfitting, out-of-sample validation, statistical significance, transaction costs, regime robustness, reproducibility and testable code.<br><br>🌱 Currently Building<br><br>My next stage of development is focused on combining C++ + Mathematics + Data Structures & Algorithms + Quantitative Finance.<br><br>Areas of interest include limit-order-book and matching-engine systems, event-driven market simulators, Indian market-data research, intraday alpha research, market microstructure, volatility modelling, options pricing, Monte Carlo methods, quantitative risk engines and high-performance numerical computing.<br><br>📚 Research & Learning Philosophy<br><br>Understand the mathematics. Build the algorithm. Test it honestly. Measure what matters. Then optimise the implementation.<br><br>I am especially interested in projects where mathematical ideas can be translated into efficient, testable and reproducible software.<br><br>🏆 Selected Highlights<br><br>MCA: 9.10/10 CPI, First Division with Honours, 2nd Rank<br><br>MSc Mathematics: 8.36/10, First Class, 3rd Rank<br><br>WorldQuant BRAIN IQC 2026: Gold Level, reported Top 2.5%<br><br>Oracle Agentic AI Foundations Associate: 98% examination score<br><br>KIAC Winter School on AI for Fintech — IISc<br><br>ACM India Winter School 2025: AI and Finance — IIIT Hyderabad<br><br>📫 Connect With Me<br><br> <br><br>🐙 GitHub<br><br>⭐ Thanks for visiting<br><br>I am building this profile as a public record of my journey from mathematics and computational modelling toward quantitative research and systematic finance.
 
-Aspiring Quantitative Researcher | Mathematics | Computational Finance | Machine Learning
 
-I am an aspiring PhD researcher and quantitative researcher with an interdisciplinary background in Mathematics and Computer Applications. I work at the intersection of mathematical theory, statistical inference, optimisation, machine learning and computational research.
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/vijaybalas144) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vbalas007@gmail.com) 
 
-My long-term goal is to build a career in quantitative research, quantitative finance, systematic trading and high-frequency trading, while pursuing research that combines rigorous mathematics with efficient computational methods.
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=flat&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=flat&logo=numpy&logoColor=blue) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=flat&logo=bitbucket&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=flat&logo=selenium&logoColor=white) ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=flat&logo=cypress&logoColor=058a5e) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=flat&logo=jira&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=flat&logo=Trello&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat&logo=kubernetes&logoColor=white) ![OpenAPI Specification](https://img.shields.io/badge/openapiinitiative-%23000000.svg?style=flat&logo=openapiinitiative&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat&logo=microsoft%20sql%20server&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=flat&logo=apache&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=flat&logo=Apache%20Maven&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=flat&logo=jenkins&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=flat&logo=.net&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat&logo=microsoftazure&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=flat&logo=windows-terminal&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=flat&logo=r&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=flat&logo=powershell&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat&logo=notion&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=ronin144&theme=neon&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=ronin144&theme=neon&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=ronin144&theme=neon&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-🔬 About Me
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=ronin144&theme=gotham&no-frame=false&no-bg=false&margin-w=4)
 
-🎓 MSc Mathematics — Sathyabama Institute of Science and Technology
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-💻 MCA — GLA University
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=ronin144&limit=5&theme=gotham&combine_all_yearly_contributions=true)
 
-🧮 Strong foundation in probability, stochastic processes, statistical inference, optimisation, numerical methods and mathematical modelling
+---
+[![](https://komarev.com/ghpvc/?username=ronin144&icon=2&color=13)](https://visitcount.itsvg.in)
 
-📊 Interested in quantitative finance, algorithmic trading, portfolio optimisation and alpha research
-
-🤖 Researching machine learning, reinforcement learning, inverse reinforcement learning and Bayesian modelling
-
-🧠 Interested in operations research and decision-making under uncertainty
-
-🧪 Passionate about reproducible computational research, open-source projects and rigorous experimentation
-
-🌏 Based in India
-
-🎯 Career Goal
-
-My goal is to become a quantitative researcher capable of moving between:
-
-Mathematics → Statistical Modelling → Algorithms → C++/Python → Backtesting → Risk Management → Real-World Systems
-
-I want to pursue doctoral-level research while developing the engineering and quantitative skills required for research-driven roles in quant trading, systematic investment, market microstructure, financial modelling and high-performance computing.
-
-🧩 Research Interests
-
-Quantitative Finance • Algorithmic & Systematic Trading • High-Frequency Trading • Alpha Research • Portfolio Optimisation • Stochastic Modelling • Financial Time Series • Risk Modelling • Operations Research • Mathematical Optimisation • Reinforcement Learning • Inverse Reinforcement Learning • Bayesian Inference • Machine Learning for Finance • Computational Modelling • Market & Mechanism Design
-
-🛠️ Technical Skills
-
-Programming: Python C++ R MATLAB SQL
-
-Quantitative & Mathematical: Probability Statistics Stochastic Processes Optimisation Numerical Methods Statistical Inference Simulation Risk Modelling Linear Algebra
-
-Machine Learning: Machine Learning Deep Learning Reinforcement Learning Inverse Reinforcement Learning Generative Modelling Classification Regression Feature Engineering
-
-Scientific Computing: NumPy Pandas SciPy CVXPY PyTorch Scikit-learn Matplotlib Jupyter LaTeX
-
-Engineering & Reproducibility: Git GitHub Linux Docker Pytest GitHub Actions CI/CD FastAPI React TypeScript
-
-🚀 Featured Projects
-
-1. A Two-Stage Local Flexibility Market
-
-Operations Research • Energy Systems • Mathematical Optimisation
-
-A computational research project studying sequential local flexibility-market clearing under network and economic constraints. Focus areas include flexibility procurement, distributed energy resources, network constraints, sequential decision-making, economic incentives and market design.
-
-🔗 Repository
-
-2. Advanced Portfolio Optimization
-
-Shrinkage • CVaR • Black–Litterman • Hierarchical Risk Parity
-
-Extended classical portfolio optimisation into a computational research pipeline using 87 stocks and 261 weekly observations.
-
-Implemented Ledoit–Wolf covariance shrinkage, CVaR optimisation, Black–Litterman allocation, Hierarchical Risk Parity, walk-forward out-of-sample backtesting, transaction costs and risk/performance analysis.
-
-Built using Python, NumPy, Pandas, SciPy and CVXPY.
-
-🔗 Repository
-
-3. Learning and Adaptation in Urban Route Choice
-
-Maximum-Entropy IRL • Bayesian Updating • Computational Behavioural Modelling
-
-A reproducible independent research project using a real OpenStreetMap street network of Ahmedabad.
-
-Implemented a link-based Markov Decision Process, Maximum-Entropy Inverse Reinforcement Learning, soft value iteration, state-visitation recursion, analytical gradients, L-BFGS-B optimisation and Gaussian/Kalman-style Bayesian belief updating.
-
-Achieved Pearson r = 0.973 for population-level reward recovery with approximately 4,000 lines of tested Python and 230 automated tests.
-
-🔗 Repository
-
-4. Synthetic Fraud Transaction Generation & Detection
-
-CVAE • Differential Privacy • Financial Machine Learning
-
-An MCA research project investigating the privacy–utility trade-off in synthetic financial data generation.
-
-Implemented Conditional Variational Autoencoders, Differentially Private SGD, privacy accounting, synthetic data generation, fraud classification and privacy/fidelity evaluation using PyTorch, Opacus and Scikit-learn.
-
-🔗 Repository
-
-5. Wave Attractors in Rotating and Stratified Fluids
-
-Mathematical Modelling • Differential Equations • Fluid Dynamics
-
-MSc Mathematics research involving internal gravity and inertial waves, wave reflection, ray tracing, wave-attractor formation, viscous dissipation, shear-layer behaviour, nonlinear stratification and Triadic Resonant Instability.
-
-🔗 GitHub Profile
-
-📈 Quantitative Research
-
-WorldQuant BRAIN — IQC 2026
-
-I explore systematic equity-alpha research through value, momentum, reversal and quality hypotheses using time-series operators, cross-sectional ranking, neutralisation, decay and diversification.
-
-Stage 1: Gold Level
-Reported rank: 3,827 / 152,532 — Top 2.5%
-
-🧪 How I Approach Research
-
-A good quantitative project should go beyond producing a model that simply works on one dataset.
-
-Research Question
-        ↓
-Mathematical Hypothesis
-        ↓
-Data & Feature Design
-        ↓
-Statistical Testing
-        ↓
-Model / Algorithm
-        ↓
-Backtesting / Simulation
-        ↓
-Out-of-Sample Validation
-        ↓
-Risk Analysis
-        ↓
-Reproducible Implementation
-
-I care particularly about look-ahead bias, overfitting, out-of-sample validation, statistical significance, transaction costs, regime robustness, reproducibility and testable code.
-
-🌱 Currently Building
-
-My next stage of development is focused on combining C++ + Mathematics + Data Structures & Algorithms + Quantitative Finance.
-
-Areas of interest include limit-order-book and matching-engine systems, event-driven market simulators, Indian market-data research, intraday alpha research, market microstructure, volatility modelling, options pricing, Monte Carlo methods, quantitative risk engines and high-performance numerical computing.
-
-📚 Research & Learning Philosophy
-
-Understand the mathematics. Build the algorithm. Test it honestly. Measure what matters. Then optimise the implementation.
-
-I am especially interested in projects where mathematical ideas can be translated into efficient, testable and reproducible software.
-
-🏆 Selected Highlights
-
-MCA: 9.10/10 CPI, First Division with Honours, 2nd Rank
-
-MSc Mathematics: 8.36/10, First Class, 3rd Rank
-
-WorldQuant BRAIN IQC 2026: Gold Level, reported Top 2.5%
-
-Oracle Agentic AI Foundations Associate: 98% examination score
-
-KIAC Winter School on AI for Fintech — IISc
-
-ACM India Winter School 2025: AI and Finance — IIIT Hyderabad
-
-📫 Connect With Me
-
- 
-
-🐙 GitHub
-
-⭐ Thanks for visiting
-
-I am building this profile as a public record of my journey from mathematics and computational modelling toward quantitative research and systematic finance.
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
